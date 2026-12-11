@@ -1,4 +1,5 @@
-AGENDA 
+# AGENDA
+
 # JavaScript Topics
 
 ## 1. Different Console Methods
@@ -6,7 +7,7 @@ AGENDA
 - `console.error()`
 - `console.info()`
 - `console.warn()`
-- Other console methods
+- Other Console Methods
 
 ## 2. All Best Practices Mentioned on the LMS
 - Indentation
@@ -21,7 +22,6 @@ AGENDA
 ## 5. Variable Number of Arguments Passed to Functions
 
 ## 6. Debugging Strategies
-
 
 ## Slide 1: Introduction
 
