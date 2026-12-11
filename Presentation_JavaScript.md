@@ -1,3 +1,15 @@
+AGENDA 
+
+Different Console Methods: console.log, console.error, console.info, etc.
+All Best Practices Mentioned on the LMS:
+Indentation
+Variable Naming
+Loop Variable Naming
+Other Coding Best Practices
+Passing Functions to Other Functions and Invoking Them on Demand
+Named Functions vs. Anonymous Functions
+Variable Number of Arguments Passed to Functions
+Debugging Strategies
 
 
 ## Slide 1: Introduction
