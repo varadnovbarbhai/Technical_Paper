@@ -1,15 +1,26 @@
 AGENDA 
+# JavaScript Topics
 
-Different Console Methods: console.log, console.error, console.info, etc.
-All Best Practices Mentioned on the LMS:
-Indentation
-Variable Naming
-Loop Variable Naming
-Other Coding Best Practices
-Passing Functions to Other Functions and Invoking Them on Demand
-Named Functions vs. Anonymous Functions
-Variable Number of Arguments Passed to Functions
-Debugging Strategies
+## 1. Different Console Methods
+- `console.log()`
+- `console.error()`
+- `console.info()`
+- `console.warn()`
+- Other console methods
+
+## 2. All Best Practices Mentioned on the LMS
+- Indentation
+- Variable Naming
+- Loop Variable Naming
+- Other Coding Best Practices
+
+## 3. Passing Functions to Other Functions and Invoking Them on Demand
+
+## 4. Named Functions vs. Anonymous Functions
+
+## 5. Variable Number of Arguments Passed to Functions
+
+## 6. Debugging Strategies
 
 
 ## Slide 1: Introduction
