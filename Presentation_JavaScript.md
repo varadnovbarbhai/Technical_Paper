@@ -43,8 +43,7 @@ debug programs.
   `console.time()`        Start measuring         `console.time("loop")`
                           execution time          
 
-  `console.timeEnd()`     End measuring execution `console.timeEnd("loop")`
-                          time                    
+               
   -----------------------------------------------------------------------------------------
 
 ### Demonstration
@@ -59,7 +58,6 @@ console.warn("This feature is deprecated");
 console.error("Unable to fetch user details");
 ```
 
-### Question for the audience
 
 **Why should we use `console.error()` instead of displaying every
 message using `console.log()`?**
@@ -133,6 +131,54 @@ Common JavaScript naming conventions:
 -   Avoid unnecessary abbreviations.
 -   Use `UPPER_SNAKE_CASE` for constants that represent fixed
     configuration values.
+
+    Naming conventions are standard ways of naming variables, functions, classes, and constants in programming.
+
+Here are the most common naming conventions used in JavaScript:
+1. camelCase
+- First word starts with a lowercase letter.
+- Every subsequent word starts with an uppercase letter.
+- Commonly used for variables and functions.
+let firstName = "Varad";
+let totalPrice = 500;
+
+function calculateTotalPrice() {
+  // logic
+}
+
+2. PascalCase
+- Every word starts with an uppercase letter.
+- Commonly used for classes and constructors.
+class StudentDetails {
+  constructor(firstName) {
+    this.firstName = firstName;
+  }
+}
+
+3. snake_case
+- All letters are lowercase.
+- Words are separated by underscores.
+let first_name = "Varad";
+let total_price = 500;
+
+Common in Python, but less common in JavaScript.
+4. UPPER_SNAKE_CASE
+- All letters are uppercase.
+- Words are separated by underscores.
+- Commonly used for constants representing fixed configuration values.
+const MAX_RETRY_COUNT = 5;
+const API_BASE_URL = "https://example.com";
+
+
+What should you remember?
+JavaScript:
+- Variables and functions → camelCase
+- Classes → PascalCase
+- Constants → UPPER_SNAKE_CASE
+Python:
+- Variables and functions → snake_case
+- Classes → PascalCase
+- Constants → UPPER_SNAKE_CAS
 
 ### 3. Loop Variable Naming
 
