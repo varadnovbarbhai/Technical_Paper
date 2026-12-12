@@ -25,6 +25,11 @@
 
 ## Slide 1: Introduction
 
+
+
+
+
+
 ### Have you ever written code that works but is difficult to understand, debug, or maintain?
 
 Writing good code is not just about getting the correct output. It is
