@@ -1,3 +1,5 @@
+avaScript & Web Development – Questions and Answers
+Beginner-friendly explanations with examples for cohort discussion and interview preparation.
 1. Kiran B L: What is the difference between mouseover and mouseenter?
 Both events occur when the mouse pointer enters an element, but they behave differently.
 - mouseover: Triggers when the mouse enters an element or any of its child elements.
